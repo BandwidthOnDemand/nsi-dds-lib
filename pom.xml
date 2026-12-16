@@ -21,9 +21,9 @@
     <!-- renovate: datasource=maven depName=org.glassfish.jersey:jersey-bom -->
     <jersey.version>4.0.3</jersey.version>
     <!-- renovate: datasource=maven depName=jakarta.xml.bind:jakarta.xml.bind-api -->
-    <jakarta-xml-bind.version>4.0.5</jakarta-xml-bind.version>
+    <jakarta-xml-bind.version>4.0.6</jakarta-xml-bind.version>
     <!-- renovate: datasource=maven depName=org.apache.httpcomponents.client5:httpclient5 -->
-    <httpclient5.version>5.6.5</httpclient5.version>
+    <httpclient5.version>5.6.6</httpclient5.version>
     <bouncycastle.version>1.87</bouncycastle.version>
     <!-- TLS has its own patch releases; bcprov/bcpkix/bcutil remain at 1.86. -->
     <bouncycastle-tls.version>1.87</bouncycastle-tls.version>
@@ -47,7 +47,7 @@
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-deploy-plugin -->
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     <!-- renovate: datasource=maven depName=org.codehaus.mojo:versions-maven-plugin -->
-    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
+    <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
     <project.scm.id>github</project.scm.id>
     <!-- Validate handwritten Javadoc separately with compiled models on the classpath. -->
     <maven.javadoc.skip>true</maven.javadoc.skip>
@@ -218,7 +218,7 @@
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>jaxb2-maven-plugin</artifactId>
-        <version>4.3.0</version>
+        <version>4.3.1</version>
         <executions>
           <!-- Generate the DDS schema model. -->
           <execution>
