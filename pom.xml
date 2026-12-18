@@ -35,9 +35,9 @@
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-compiler-plugin -->
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-surefire-plugin -->
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-failsafe-plugin -->
-    <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-clean-plugin -->
     <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
     <!-- renovate: datasource=maven depName=org.apache.maven.plugins:maven-enforcer-plugin -->
