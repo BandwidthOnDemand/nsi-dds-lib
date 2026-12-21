@@ -23,7 +23,7 @@
     <!-- renovate: datasource=maven depName=jakarta.xml.bind:jakarta.xml.bind-api -->
     <jakarta-xml-bind.version>4.0.6</jakarta-xml-bind.version>
     <!-- renovate: datasource=maven depName=org.apache.httpcomponents.client5:httpclient5 -->
-    <httpclient5.version>5.6.6</httpclient5.version>
+    <httpclient5.version>5.7</httpclient5.version>
     <bouncycastle.version>1.87</bouncycastle.version>
     <!-- TLS has its own patch releases; bcprov/bcpkix/bcutil remain at 1.86. -->
     <bouncycastle-tls.version>1.87</bouncycastle-tls.version>
